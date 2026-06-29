@@ -3,17 +3,17 @@ import React from "react";
 const socialLinks = [
   {
     label: "GitHub",
-    href: "#",
+    href: "/",
     icon: <img src="/assets/Frame-3.svg" alt="GitHub" className="w-5 h-5" />,
   },
   {
     label: "LinkedIn",
-    href: "#",
+    href: "/",
     icon: <img src="/assets/Social.svg" alt="LinkedIn" className="w-5 h-5" />,
   },
   {
     label: "Discord",
-    href: "#",
+    href: "/",
     icon: <img src="/assets/Social-2.svg" alt="Discord" className="w-5 h-5" />,
   },
 ];
